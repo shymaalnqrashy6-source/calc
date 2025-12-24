@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Orbitron:wght@500&display=swap');
+
+body {
+  margin: 0; padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d1eaff 0%, #fffbe2 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cairo', Arial, sans-serif;
+}
+
+.calc-glass {
+  background: rgba(255,255,255,0.69);
+  backdrop-filter: blur(7px);
+  border-radius: 32px;
+  box-shadow: 0 12px 44px 0 #29559119, 0 1px 2px #2a405744 inset, 0 0 26px 0 #90e0fa19 inset;
+  margin: 20px auto;
+  width: 380px;
+  padding: 27px 22px 22px 22px;
+  border: 3.5px solid #a4c9f0c7;
+  position: relative;
+}
+
+.calc-owner {
+  text-align: center;
+  font-size: 1.13em;
+  color: #1a345e;
+  background: linear-gradient(90deg,#d7eaff,#f8f6bf 58%, #fff 100%);
+  border-radius: 7.5px;
+  margin-bottom: 9px;
+  padding: 4.5px 0;
+  font-weight: bold;
+  font-family: 'Cairo', Arial, sans-serif;
+  box-shadow: 0 1.5px 6px #ddeed243 inset;
+  letter-spacing: 0.03em;
+}
+
+.calc-brand {
+  text-align: center;
+  margin-bottom: 9px;
+  font-family: 'Orbitron', 'Cairo', Arial, sans-serif;
+  font-weight: bold;
+}
+.brand-main { color: #1955b3; font-size: 1.25em; margin-right:7px;}
+.brand-model { color: #f7a242; font-size: 1.11em;}
+.brand-class { color: #1072b8; font-size: 0.99em; margin-left:8px;}
+
+.calc-display {
+  background: rgba(248,255,252,0.96);
+  border-radius: 17px;
+  border: 2.2px solid #8bd8ed7c;
+  box-shadow: 0 2.5px 15px #72aec82c;
+  padding: 10px 17px 13px 17px;
+  font-family: 'Orbitron', 'Digital-7', monospace;
+  margin-bottom: 14px;
+  min-height: 71px;
+}
+
+.disp-row {
+  display: flex; justify-content: space-between;
+  color: #18a7be;
+  font-size: 13px;
+  opacity: .86;
+  margin-bottom: 3px;
+}
+
+.disp-expression {
+  min-height: 23px;
+  color: #212915;
+  font-size: 1.29em;
+  text-align: right;
+  letter-spacing: 0.03em;
+  margin-bottom: 1px;
+  word-break: break-all;
+  transition: color 0.15s;
+  font-family: 'Orbitron', inherit;
+}
+.disp-result {
+  min-height: 27px;
+  font-size: 2.06em;
+  text-align: right;
+  color: #21a867;
+  text-shadow: 0 1.5px 0 #c9ffd98c, 0 0 2px #b2f8e97a, 0 0 15px #c7ffe21e;
+  transition: color 0.14s;
+  font-family: 'Orbitron', monospace;
+}
+
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px 17px;
+  margin-top: 11px;
+}
+
+.btn {
+  font-size: 1.21em;
+  padding: 0.75em 0;
+  border-radius: 13px;
+  border: none;
+  min-width: 0;
+  background: linear-gradient(180deg, #eaf1f7 58%, #f6fee7 100%);
+  color: #1d2339;
+  box-shadow: 0 2.5px 9px #97abe13a, 0 0.5px 0 #9ce7c981 inset;
+  font-family: inherit;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  outline: none;
+  transition: background .09s, box-shadow .11s, color .13s;
+  cursor: pointer;
+  user-select: none;
+}
+.btn:active {
+  background: #eafaa9;
+  box-shadow: 0 1px 0 #83b2abcc;
+}
+.btn.op {
+  background: linear-gradient(180deg, #cdeaff 68%, #d7f3fc 100%);
+  color: #2988ce;
+  font-size: 1.18em;
+  font-weight: 700;
+}
+.btn.shift {
+  background: linear-gradient(180deg, #ffe79b 65%, #fffde6), #ffe094;
+  color: #c7820c;
+  font-weight: bold;
+}
+.btn.alpha {
+  background: linear-gradient(180deg, #ffbef3 82%, #ffe2f9 100%);
+  color: #aa4fa1;
+  font-weight: bold;
+}
+.btn.mode {
+  background: linear-gradient(180deg, #e6f7ff 70%, #e3fefd 100%);
+  color: #4588af;
+  font-weight: bold;
+}
+.btn.on {
+  background: linear-gradient(180deg, #a5e0c5 82%, #e7fff1 100%);
+  color: #248702;
+  font-weight: bold;
+}
+.btn.fn {
+  background: linear-gradient(180deg, #e6f2fc 82%, #d8f7eb 100%);
+  color: #41896b;
+  font-size: 1.09em;
+  font-weight: 500;
+}
+.btn.equal {
+  background: linear-gradient(180deg, #fff423 65%, #fffbe7 100%);
+  color: #b48c13;
+  font-size: 1.24em;
+  font-weight: bold;
+  border: 2px solid #e7cd5d;
+}
+.btn.clear, .btn.del {
+  background: linear-gradient(180deg, #ffdcee, #fff8fa 99%);
+  color: #b82029;
+  font-weight: bold;
+}
+.btn.clear   {border: 2px solid #fdcdd5;}
+.btn.del     {border: 2px solid #fdcdd5;}
+.btn.zero { grid-column: span 2;}
+.btn:focus { outline: 2.1px solid #2cb1ed6a; }
+@media (max-width: 500px) {
+  .calc-glass { width: 97vw; padding:12px; }
+  .calc-display { padding:8px 4vw; }
+}
